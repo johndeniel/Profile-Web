@@ -3,8 +3,6 @@
 import { PersonalInformationCard } from '@/components/personal-information';
 import { Headline } from '@/components/headline';
 import { SocialLinks } from '@/components/social-links';
-import { TechStackList } from '@/components/tech-stack';
-import { ProfessionalExperienceList } from '@/components/professional-experience';
 import { EducationalAttainmentList } from '@/components/educational-attainment';
 import { GitHubProjects } from '@/components/github-projects';
 import { GitHubProjectsSkeleton } from '@/components/github-projects-skeleton';
@@ -16,7 +14,6 @@ import { useGitHubRepos } from '@/hooks/use-github-repos';
 import {
   mockPersonalInformation,
   mockSocialLinks,
-  mockTechStack,
   mockProfessionalExperience,
   mockEducationalAttainment,
   mockCurriculumVitae,
@@ -53,9 +50,6 @@ export default function HomePage() {
           <Headline person={people[0]} />
           <SocialLinks links={mockSocialLinks} />
           {/* <TechStackList techs={mockTechStack} /> */}
-          <ProfessionalExperienceList
-            experiences={mockProfessionalExperience}
-          />
           <EducationalAttainmentList educations={mockEducationalAttainment} />
         </div>
 
